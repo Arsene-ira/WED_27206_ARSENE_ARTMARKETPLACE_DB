@@ -261,7 +261,6 @@ WHERE status = 'VALID'
 GROUP BY object_type;
 ```
 
-For detailed installation instructions, see [Deployment Guide](documentation/deployment_guide.md).
 
 ---
 
@@ -273,14 +272,6 @@ For detailed installation instructions, see [Deployment Guide](documentation/dep
 
 - **[Data Dictionary](documentation/data_dictionary_complete.md)** - Complete table, column, and constraint definitions
 - **[Architecture Overview](documentation/architecture_overview.md)** - System design and component relationships
-- **[Design Decisions](documentation/design_decisions.md)** - Technical choices and rationale
-- **[Testing Strategy](documentation/testing_strategy.md)** - Test approach and results
-- **[Deployment Guide](documentation/deployment_guide.md)** - Step-by-step installation
-
-### Additional Resources
-
-- **[Troubleshooting Guide](Troubleshooting_Guide.md)** - Common errors and solutions
-- **[Corrected Scripts Reference](Corrected_Scripts_Quick_Reference.md)** - Execution order
 
 ---
 
@@ -317,7 +308,6 @@ For detailed installation instructions, see [Deployment Guide](documentation/dep
 @phase5/Phase5_Validation_Queries.sql
 ```
 
-For detailed testing strategy, see [Testing Documentation](documentation/testing_strategy.md).
 
 ---
 
